@@ -74,5 +74,7 @@ The app will launch in your default browser. Use the sidebar to select polynomia
 
 **Built for control engineers who need to see stability at a glance.**
 
-**License:** MIT  
-**Author:** @mayyyk
+---
+
+**License**: MIT
+**Author**: [@mayyyk](https://github.com/mayyyk)
