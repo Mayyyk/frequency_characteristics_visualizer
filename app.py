@@ -233,7 +233,6 @@ if system:
         #     else:
         #         st.text(str(zpk(system))) # It's TF, so convert it
                 
-        # except Exception as e:
         #     st.error(f"Error during conversion: {e}")
 else:
     # If 'system' is None (due to parse error or empty fields)
