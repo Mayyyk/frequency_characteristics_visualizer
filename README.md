@@ -6,7 +6,7 @@ Interactive visualization platform for analyzing linear time-invariant systems t
 
 ## 📸 Demo
 
-*[Add screenshot or GIF of the application here]*
+[streamlit-app-2026-01-18-12-56-16.webm](https://github.com/user-attachments/assets/3f8eaf53-b984-460b-a7c2-31af480d5cc1)
 
 ---
 
